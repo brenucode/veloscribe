@@ -20,6 +20,17 @@
 
 ---
 
+> ## ⚠️ "My antivirus says it's a virus!" — It isn't. Please read this first.
+>
+> VeloScribe is a **brand-new, unsigned app**, so Windows SmartScreen and some antivirus tools flag it as "unknown" and may warn you or quarantine a file. **This is a false positive** — a standard precaution for any new program that hasn't built up reputation yet, not a sign of actual malware.
+>
+> **Why isn't it signed?** Removing the warning requires a **code-signing certificate that costs around US$300 per year**. For a free, solo-made tool that isn't worth it (yet) — so you get the warning instead.
+>
+> **What to do:**
+> - **"Windows protected your PC"** → click **More info → Run anyway**.
+> - **Antivirus removed/blocked a file?** → restore it from quarantine and add the VeloScribe folder as an exception, then reinstall.
+> - Peace of mind: VeloScribe transcribes your audio **100% on your own machine** — nothing is ever uploaded.
+
 ## ✨ What it does
 
 - **Audio → MIDI** — feed it an MP3/WAV/FLAC (or a link from 1000+ sites) and get a piano transcription.
