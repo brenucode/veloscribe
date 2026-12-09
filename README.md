@@ -3,119 +3,99 @@
 </p>
 
 <p align="center">
-  <strong>Turn any song — or any piano tutorial video — into a playable MIDI.</strong><br/>
-  Drop a file, paste a link, or hand it a tutorial video; VeloScribe turns it into a clean <code>.mid</code> for <a href="https://github.com/brenucode/velo-midiplayer">Velo</a>.
+  <b>Turns a song into a piano MIDI.</b><br/>
+  Drop an audio file, paste a link or hand it a piano tutorial, and you get a <code>.mid</code> ready for <a href="https://github.com/brenucode/velo-midiplayer">Velo</a>.
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/platform-Windows%2010%2F11-1c1c23?style=flat-square" />
-  <img src="https://img.shields.io/badge/version-v0.3-c8ff4d?style=flat-square&labelColor=1c1c23" />
-  <img src="https://img.shields.io/badge/runs-100%25%20offline-c8ff4d?style=flat-square&labelColor=1c1c23" />
-  <img src="https://img.shields.io/badge/made%20by-brenu-1c1c23?style=flat-square" />
+  <img src="https://img.shields.io/badge/platform-Windows-1c1c23?style=flat-square" />
+  <img src="https://img.shields.io/badge/version-v0.4.0-c8ff4d?style=flat-square&labelColor=1c1c23" />
+  <img src="https://img.shields.io/badge/license-Proprietary-1c1c23?style=flat-square" />
 </p>
 
 <p align="center">
   <a href="https://github.com/brenucode/veloscribe/releases/latest"><img src="https://img.shields.io/badge/⬇%20Download%20VeloScribe-c8ff4d?style=for-the-badge&labelColor=1c1c23" /></a>
 </p>
 
----
+A lot of songs people ask for in Velo have no MIDI anywhere. VeloScribe is for those. It listens to the song and writes down the notes, all on your own PC.
 
-> ## ⚠️ "My antivirus says it's a virus!" — It isn't. Please read this first.
->
-> VeloScribe is a **brand-new, unsigned app**, so Windows SmartScreen and some antivirus tools flag it as "unknown" and may warn you or quarantine a file. **This is a false positive** — a standard precaution for any new program that hasn't built up reputation yet, not a sign of actual malware.
->
-> **Why isn't it signed?** Removing the warning requires a **code-signing certificate that costs around US$300 per year**. For a free, solo-made tool that isn't worth it (yet) — so you get the warning instead.
->
-> **What to do:**
-> - **"Windows protected your PC"** → click **More info → Run anyway**.
-> - **Antivirus removed/blocked a file?** → restore it from quarantine and add the VeloScribe folder as an exception, then reinstall.
-> - Peace of mind: VeloScribe transcribes your audio **100% on your own machine** — nothing is ever uploaded.
+## New in 0.4.0
 
-## 🎬 New in v0.3 — it can *watch* a piano tutorial
+It tells you when it's done.
 
-Hand VeloScribe a tutorial video and it **reads the falling notes straight off
-the screen**, instead of guessing them from the sound.
+- The progress bar follows how long each step really takes, so 40% means you've waited about 40% of the time. It never goes backwards.
+- When it finishes you get a chord, a flashing taskbar button and a Windows notification with the song's name. Any of them can be turned off. The notification idea came from The Bosnov Guy.
+- Settings stay put after you close the app. Before this, every one of them went back to default on the next launch.
+- Screen reading starts off now. It's more accurate but makes the wait about three times longer, so turn it on when a video is worth it.
+- When it looks for a ready-made MIDI of the same song, it checks [velomidi.com](https://velomidi.com) first.
 
-That difference is real. Transcribing audio means working out by ear which notes
-are inside a chord, and quiet or buried ones get lost. The screen has no such
-problem — a bar is either there or it is not. So you get **exact pitch, exact
-timing**, and since the two hands are usually different colours, **each hand
-lands on its own track**.
+Older versions are [at the bottom](#earlier-releases).
 
-**What you have to do: nothing.** Drop a video in, or paste a link. VeloScribe
-looks at it, finds the keyboard, and reads it. If there is no keyboard on screen
-— a normal music video, a live performance — it just listens, exactly like
-before.
+## What it does
 
-### It listens as well, and that is why it takes longer
+**It turns audio into a piano MIDI.** MP3, WAV, FLAC, or a link from YouTube, Spotify, SoundCloud, TikTok, Instagram and a lot more. The transcription runs on your PC, and your audio is never uploaded anywhere.
 
-When VeloScribe reads a video it **also runs the full listening pass**, then
-merges the two. The screen gives the notes; the sound gives **how hard each note
-was struck** and **any note an overlay was covering**. The result tells you how
-much the two readings agreed.
+**It can read a piano tutorial off the screen.** If the video has notes falling onto a keyboard, VeloScribe reads them straight from the picture, and the two hands usually land on separate tracks. It still listens too, for how hard each note was hit and for anything an overlay covered. No keyboard in the video, it just listens. Turn it on in **Settings → Screen reading**.
 
-That is two passes over the same file, so **a video takes roughly three times as
-long as plain audio**.
+**You hear it before you save it.** The result plays on a grand piano with a piano roll and an 88-key keyboard, and **Save to Velo** drops the `.mid` straight into Velo's queue.
 
-### 🔇 Only care about audio? Turn it off
+**It makes letter sheets** for QWERTY pianos like Roblox and Virtual Piano, transposed so you can actually play them. Pick Faithful, Balanced or Easy, and it tells you how hard the result is.
 
-If you mostly convert songs rather than tutorials — or you simply want it fast —
-open **Settings → Screen reading** and switch it off. VeloScribe will then only
-ever listen, which is quicker, and it will not even download the picture half of
-a link.
+**It finds songs that already exist.** If someone already made a MIDI of that song, VeloScribe shows it next to yours so you can compare.
 
-You can always tell which mode you are in: with screen reading on, the
-**Convert** tab shows a **"Screen reading on"** badge in the corner.
+## Install
 
-**Also new:** letter sheets for QWERTY pianos (transposed to be playable, with a
-difficulty rating) · Instagram links · and VeloScribe now **updates itself** —
-no more finding out months later that a new version exists.
+Grab `VeloScribe-Setup-x.y.z.exe` from [Releases](https://github.com/brenucode/veloscribe/releases/latest) and run it. No admin needed, and it updates itself from then on.
 
-## ✨ What it does
+You need Windows 10 or 11, 64-bit.
 
-- **Audio → MIDI** — feed it an MP3/WAV/FLAC (or a link from 1000+ sites) and get a piano transcription.
-- **Video → MIDI** — reads piano-tutorial videos off the screen, and cross-checks them against the sound.
-- **State-of-the-art piano engine** — built on a dedicated high-resolution piano transcription model, so it captures the real notes instead of producing ghost notes.
-- **Built-in preview** — hear the result on a real piano sound and watch it on a piano roll + 88-key keyboard before saving.
-- **Playability controls** — instantly thin out the notes (full → two-hands → melody only) without re-running the AI.
-- **Letter sheets** — export a Virtual-Piano letter sheet, transposed so it is actually playable, with a difficulty rating.
-- **Library match** — finds ready-made MIDIs of the same song from public libraries, so you can compare with your transcription.
-- **Saves straight to Velo** — drops the `.mid` into your Velo queue automatically.
+<details>
+<summary><b>My antivirus says it's a virus</b></summary>
+<br/>
 
-## ⬇️ Download & install
+It's a false positive. VeloScribe is new and unsigned, and antivirus tools don't trust a program nobody has seen yet.
 
-1. Grab the latest **[VeloScribe-Setup](https://github.com/brenucode/veloscribe/releases/latest)** from Releases.
-2. Run it — it installs to your user folder (no admin needed) and adds a Start Menu shortcut.
-3. Open VeloScribe, drop a song or paste a link, and hit **Convert**.
+Getting rid of the warning costs about US$300 a year for a certificate, and VeloScribe is free, so you get the warning instead. The transcription runs on your PC. Links need the internet to download the audio, and that's the only thing it goes online for, apart from the update check.
 
-> Windows may show a "Windows protected your PC" notice for a new app — click **More info → Run anyway**.
+</details>
 
-**Already on an older version?** This one hop is manual — download and run the
-installer above and it upgrades in place, keeping your settings. From v0.3
-onwards VeloScribe checks for new versions itself and offers to update with one
-click.
+<details>
+<summary><b>It won't open</b></summary>
+<br/>
 
-## 🎬 How to use
+- *"Windows protected your PC"*: click **More info**, then **Run anyway**.
+- Antivirus took a file: restore it from quarantine, add the VeloScribe folder as an exception and run the installer again.
 
-1. **Drop** an audio file or **paste** a link.
-2. Wait for the transcription (the preview appears automatically).
-3. Adjust **Playability** / **Cleanup** to taste, press play to preview.
-4. **Save to Velo** — done.
+</details>
 
-## 🙋 FAQ
+<details>
+<summary><b>Updating from 0.2 or older</b></summary>
+<br/>
 
-**Does it work offline?** Yes for files — including videos. Links need internet to download the audio.
+0.2 had no updater, so it can't know newer versions exist. Download the installer once and run it. It upgrades in place and keeps your settings.
 
-**What kind of video can it read?** A piano tutorial where the notes fall onto a keyboard on screen (the Synthesia layout). If there is no keyboard in the picture, VeloScribe just listens to it instead.
+</details>
 
-**What does it cost?** Free.
+## Earlier releases
 
-**Is my audio uploaded anywhere?** No — transcription runs 100% locally on your machine.
+<details>
+<summary><b>v0.3.0 → v0.1.0</b></summary>
+
+- **0.3.0** · reads piano tutorials off the screen, letter sheets, Instagram links, and VeloScribe updates itself.
+- **0.2.0** · Spotify, SoundCloud and TikTok links.
+- **0.1.0** · the first one. Audio and links to a piano MIDI, with a preview before you save.
+
+</details>
+
+## Without installing anything
+
+The same transcription runs on [velomidi.com/transcribe](https://velomidi.com/transcribe) and through the bot on the VeloMIDI Discord.
+
+## About the source
+
+VeloScribe is closed source and free. There's no source to build here. This repo is the download page.
 
 ---
 
-<div align="center">
-
-Made by **brenu** · companion tool for [Velo](https://github.com/brenucode/velo-midiplayer)
-
-</div>
+<sub>I'm <a href="https://github.com/brenucode">brenu</a>, and I make VeloScribe and <a href="https://github.com/brenucode/velo-midiplayer">Velo</a> in my spare time. Copyright © 2026 brenu, all rights reserved.<br/>
+Transcription: <a href="https://github.com/Yujia-Yan/Transkun">Transkun</a> by Yujia Yan. Links: <a href="https://github.com/yt-dlp/yt-dlp">yt-dlp</a>. Preview piano: MusyngKite (<a href="https://github.com/gleitz/midi-js-soundfonts">midi-js-soundfonts</a>). The full list of licences ships with the app.</sub>
